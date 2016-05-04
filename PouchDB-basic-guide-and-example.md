@@ -338,3 +338,5 @@ window.onload = function () {
     };
 };
 ```
+
+You can download sample code 2 [here](https://drive.google.com/file/d/0BxyyS-Vvll6NZ0U2TzBVVDdQUjQ/view?usp=sharing)
