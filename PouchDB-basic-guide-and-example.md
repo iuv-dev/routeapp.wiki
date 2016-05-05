@@ -332,6 +332,7 @@ window.onload = function () {
             key: 'STH'
         }).then(function (result) {
             $("#route2").append(JSON.stringify(result.rows));
+            //$("#route2").append(JSON.stringify(result.rows[0].doc.route_id)); //retrieving route_id value
         }).catch(function (err) {
             console.log(err);
         });
