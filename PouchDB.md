@@ -18,3 +18,5 @@ We are going to store permanently data about routes and stops location in our da
 By 4th of May I figured out how to create a DB, write, retrieve and make a simple query. Here is [first guide](https://github.com/iuv-dev/routeapp/wiki/PouchDB-basic-guide-and-example) about basics.  
 
 Now we are working on how to access a certain value from query (not the entire document like I did), make a complex query, how should AngularJS and PouchDB work together and also how should we read a comma delimited file in our application. Also, we should understand promises to use PouchDB(it's recommended). Please, read [article about promises](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) from a PouchDB contributor.
+
+6th of May: working on how to make a pre-built database - guide [here](https://pouchdb.com/2016/04/28/prebuilt-databases-with-pouchdb.html). We choose number 2 as we are making just a web-app for now. Let's leave hybrid for later.
