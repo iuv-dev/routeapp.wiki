@@ -1,4 +1,4 @@
-**WARNING**: too much geek stuff here.
+**WARNING**: too much of a hassle to make it.
 
 Making a prebuilt database would happen only once before we'll release the app. 
 
