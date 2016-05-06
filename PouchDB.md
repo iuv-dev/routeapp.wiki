@@ -11,7 +11,7 @@ Of course, the best source of learning is [PouchDB official website](https://pou
 
 ##How are we going to use it in our project
 
-We are going to store permanently data about routes and stops location in our database. Data about trip_id and stop_sequence will be queried from AT API.
+We are going to store permanently data about routes and stops location in our database ([This](https://github.com/iuv-dev/routeapp/wiki/How-to-make-a-prebuilt-PouchDB-database) is how it gonna be made). Data about trip_id and stop_sequence will be queried from AT API.
 
 ##What has been done
 
